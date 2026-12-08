@@ -1,3 +1,3 @@
 # demo
 first git repository
-auther
+author -akshat raj
